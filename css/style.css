@@ -92,7 +92,7 @@ header {
 .img-principal {
     display: flex;
     margin-bottom: 75px;
-    margin-left: 550px;
+    margin-left: 35%;
     width: 100px;
     height: 400px;
 }
